@@ -1,0 +1,96 @@
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------
+# Virtual environments
+# ---------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.conda/
+.env
+.env.*
+
+# ---------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ---------------------------------------------------------------
+# Data (keep folder structure via .gitkeep, ignore actual data)
+# Patient / sensor recordings must never be committed.
+# ---------------------------------------------------------------
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.csv
+*.h5
+*.hdf5
+*.parquet
+*.mat
+*.edf
+*.npy
+*.npz
+
+# ---------------------------------------------------------------
+# Models, experiment outputs and logs
+# ---------------------------------------------------------------
+models/
+checkpoints/
+outputs/
+results/
+runs/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.log
+lightning_logs/
+mlruns/
+wandb/
+
+# ---------------------------------------------------------------
+# IDE / editor
+# ---------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.cursor/
+.cursorignore
+.cursorrules
+.dist/
+*.swp
+*.swo
+
+# ---------------------------------------------------------------
+# OS files
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
